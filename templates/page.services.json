@@ -1,0 +1,513 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_JHXDmr": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_wfyTNG": {
+          "type": "heading",
+          "settings": {
+            "title": "Learn the world of vintage with clarity and confidence.",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-1-base"
+          }
+        },
+        "text_CUDFPE": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Most people learn to source by making expensive mistakes. I did too, until I built a practice that changed how I see, select, and decide. That knowledge is now yours. Private coaching, practical guides and insider tools for collectors, vintage sellers, and anyone who wants to shop with a sharper eye.</p>",
+            "text_font_class": "fs-body-100"
+          }
+        }
+      },
+      "block_order": [
+        "heading_wfyTNG",
+        "text_CUDFPE"
+      ],
+      "name": "t:sections.image_with_text.presets.name",
+      "settings": {
+        "image_position": "left",
+        "image": "shopify://shop_images/hands-with-book.jpg",
+        "aspect_ratio": "square",
+        "focal_point": "image_presentation",
+        "image_caption": "",
+        "text_alignment": "left",
+        "show_small_image": false,
+        "image_small_aspect": "square",
+        "image_small_focal_point": "image_presentation",
+        "background_color": "#f5f4f2",
+        "text_color": "#363732",
+        "button_background_color": "#4b5335",
+        "button_text_color": "#f5f4f2",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-only"
+      }
+    },
+    "custom_liquid_cqzREG": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom_liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<style>\n  .custom-divider {\n    width: 70%;\n    margin: 0 auto;\n    border: none;\n    border-top: 1px solid #363732;\n  }\n</style>\n<hr class=\"custom-divider\">",
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "multi_column_g7kM7J": {
+      "type": "multi-column",
+      "blocks": {
+        "column_C9pmHt": {
+          "type": "column",
+          "settings": {
+            "accent": "THE ONE & DONE",
+            "heading": "The Strategy Session",
+            "heading_tag": "h3",
+            "heading_font_class": "fs-heading-3-base",
+            "text": "<p>A high-impact 90-minute deep dive to untangle your specific business, sourcing, shipping,or brand questions.</p><p></p>",
+            "text_font_class": "fs-body-100",
+            "text_max_width": 100,
+            "link": "shopify://products/strategy-session-one-and-done",
+            "link_text": "Book Your Session",
+            "button_style": "btn--secondary"
+          }
+        },
+        "column_yLyLzB": {
+          "type": "column",
+          "settings": {
+            "accent": "THE atelier advisory",
+            "heading": "3-Month Coaching",
+            "heading_tag": "h3",
+            "heading_font_class": "fs-heading-3-base",
+            "text": "<p>Structured, private guidance for building or refining a business, grounded in real sourcing experience of the European market.</p>",
+            "text_font_class": "fs-body-100",
+            "text_max_width": 100,
+            "link": "shopify://products/the-atelier-advisory-3-month-program",
+            "link_text": "Explore More",
+            "button_style": "btn--secondary"
+          }
+        }
+      },
+      "block_order": [
+        "column_C9pmHt",
+        "column_yLyLzB"
+      ],
+      "custom_css": [
+        ".multi-column__grid-item-text-container {display: flex; flex-direction: column; justify-content: space-between; height: 100%;}"
+      ],
+      "name": "t:sections.multi_column.presets.name",
+      "settings": {
+        "title": "Coaching",
+        "heading_tag": "h2",
+        "heading_font_class": "fs-heading-2-base",
+        "subheading": "<p>Work directly with me to gain clarity, direction, and practical guidance shaped by real sourcing experience.</p>",
+        "heading_alignment": "center",
+        "content_vertical_alignment": "center",
+        "content_background_padding": "medium",
+        "columns": "2",
+        "column_spacing": 28,
+        "row_spacing": 28,
+        "column_alignment": "center",
+        "enable_slider_mobile": false,
+        "columns_mobile": "1",
+        "column_spacing_mobile": 20,
+        "row_spacing_mobile": 20,
+        "column_alignment_mobile": "center",
+        "background_behind_columns": true,
+        "background_color": "#dccbc6",
+        "text_color": "#363732",
+        "button_background_color": "#4b5335",
+        "button_text_color": "#f5f4f2",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-bottom-only"
+      }
+    },
+    "featured_product_tX38er": {
+      "type": "featured-product",
+      "blocks": {
+        "product_header_wDiXMx": {
+          "type": "product_header",
+          "settings": {
+            "title_tag": "h2",
+            "show_divider": true,
+            "show_vendor": true,
+            "show_sku": true,
+            "show_discount": true,
+            "discount_format": "percent_off",
+            "show_product_rating": false,
+            "show_sale_badge": true,
+            "show_custom_badges": true
+          }
+        },
+        "variant_picker_rC3YaU": {
+          "type": "variant_picker",
+          "settings": {
+            "variant_popup_option": "Size",
+            "variant_popup_icon": "none",
+            "variant_popup_text": "Size guide",
+            "variant_popup_page": "",
+            "swatch_size": "medium",
+            "chip_layout": "3col"
+          }
+        },
+        "quantity_selector_eCh7yw": {
+          "type": "quantity_selector",
+          "settings": {
+            "show_labels": true
+          }
+        },
+        "buy_buttons_rWHdFB": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true
+          }
+        },
+        "description_PBwBmw": {
+          "type": "description",
+          "settings": {
+            "title": "Description",
+            "title_tag": "h3",
+            "text_font_class": "fs-body-100",
+            "column_placement": "right",
+            "display_as_collapsible_row": false,
+            "expand_by_default": false,
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "product_header_wDiXMx",
+        "variant_picker_rC3YaU",
+        "quantity_selector_eCh7yw",
+        "buy_buttons_rWHdFB",
+        "description_PBwBmw"
+      ],
+      "name": "t:sections.featured_product.presets.name",
+      "settings": {
+        "featured_product": "the-atelier-advisory-3-month-program",
+        "show_featured_media_first": false,
+        "gallery_size": "medium",
+        "enable_video_looping": true,
+        "enable_product_lightbox": true,
+        "image_aspect_ratio": "portrait",
+        "enable_gift_card_recipient": true,
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "custom_liquid_WtTpK4": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom_liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<style>\n  .custom-divider {\n    width: 70%;\n    margin: 0 auto;\n    border: none;\n    border-top: 1px solid #363732;\n  }\n</style>\n<hr class=\"custom-divider\">",
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "rich_text_mpFwWb": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_zXppVt": {
+          "type": "heading",
+          "settings": {
+            "title": "",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-2-base"
+          }
+        },
+        "text_DRKCWt": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "text_font_class": "fs-body-100"
+          }
+        }
+      },
+      "block_order": [
+        "heading_zXppVt",
+        "text_DRKCWt"
+      ],
+      "name": "t:sections.rich_text.presets.name",
+      "settings": {
+        "alignment": "left_left",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-none",
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "collection_list_grid_fibDwX": {
+      "type": "collection-list-grid",
+      "disabled": true,
+      "name": "t:sections.collection_list_grid.presets.name",
+      "settings": {
+        "heading": "The Toolkit",
+        "heading_tag": "h2",
+        "subheading": "<p>A collection of practical guides and resources designed to help you source with confidence, understand the market, and build a thoughtful vintage practice. For collectors and professionals alike.</p>",
+        "link": "shopify://collections",
+        "link_text": "View all collections",
+        "button_style": "btn--callout",
+        "columns": "3",
+        "mobile_columns": "2",
+        "collection_list": [],
+        "collection_listing_aspect_ratio": "square",
+        "label_style": "beneath",
+        "overlay_title_background_style": "solid",
+        "overlay_text_color": "#f5f4f2",
+        "overlay_title_background": "#363732",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "rich_text_NfBe68": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_PckckU": {
+          "type": "heading",
+          "settings": {
+            "title": "Success Stories",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-2-base"
+          }
+        },
+        "text_XEiBJC": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Hear from our clients about their transformative experiences and the impact our guidance has had on their lives.</p>",
+            "text_font_class": "fs-body-100"
+          }
+        }
+      },
+      "block_order": [
+        "heading_PckckU",
+        "text_XEiBJC"
+      ],
+      "name": "t:sections.rich_text.presets.name",
+      "settings": {
+        "alignment": "center_center",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "testimonials_MTVnB6": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_exBjMV": {
+          "type": "testimonial",
+          "settings": {
+            "product": "",
+            "image_position": "right",
+            "image": "shopify://shop_images/1067E829-DD4D-453C-9BCE-F8DC354F4684.jpg",
+            "aspect_ratio": "square",
+            "focal_point": "image_presentation",
+            "show_rating": true,
+            "rating": 5,
+            "quote": "Working with Kathy transformed how I source and authenticate vintage pieces. Her approach and expertise is unmatched.",
+            "author": "- Sarah M., Collector"
+          }
+        },
+        "testimonial_939Xkt": {
+          "type": "testimonial",
+          "settings": {
+            "product": "",
+            "image_position": "right",
+            "image": "shopify://shop_images/BF7C63AA-4BA9-423F-9302-47BBFC88C318.jpg",
+            "aspect_ratio": "square",
+            "focal_point": "image_presentation",
+            "show_rating": true,
+            "rating": 5,
+            "quote": "Kathy quickly identified I was diluting my brand. She guided me through refocusing my buying and my direction. The shift was immediate - amazing!",
+            "author": "- DC, Entrepreneur"
+          }
+        },
+        "testimonial_rqCkKF": {
+          "type": "testimonial",
+          "settings": {
+            "product": "",
+            "image_position": "right",
+            "image": "shopify://shop_images/IMG_2136.jpg",
+            "aspect_ratio": "square",
+            "focal_point": "image_presentation",
+            "show_rating": true,
+            "rating": 5,
+            "quote": "I planned a trip to France and had no idea what to expect. Kathy explained how to consolidate shipments and work with dealers. That call saved me, seriously.",
+            "author": "- Emma L., Vintage Dealer"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_exBjMV",
+        "testimonial_939Xkt",
+        "testimonial_rqCkKF"
+      ],
+      "name": "t:sections.testimonials.presets.name",
+      "settings": {
+        "image_size": "medium",
+        "quote_font": "body",
+        "background_color": "#dccbc6",
+        "text_color": "#363732",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "contact_form_rpP4xe": {
+      "type": "contact-form",
+      "blocks": {
+        "text_qDiCVW": {
+          "type": "text",
+          "settings": {
+            "title": "Name",
+            "required": false,
+            "width": "half"
+          }
+        },
+        "email_e3bmFF": {
+          "type": "email",
+          "settings": {
+            "title": "Email",
+            "width": "half"
+          }
+        },
+        "telephone_NpztMG": {
+          "type": "telephone",
+          "settings": {
+            "title": "Phone",
+            "required": false,
+            "width": "full"
+          }
+        },
+        "text_area_hDEdkD": {
+          "type": "text_area",
+          "settings": {
+            "title": "Message",
+            "placeholder": "Your message",
+            "required": false,
+            "height": 140,
+            "width": "full"
+          }
+        }
+      },
+      "block_order": [
+        "text_qDiCVW",
+        "email_e3bmFF",
+        "telephone_NpztMG",
+        "text_area_hDEdkD"
+      ],
+      "name": "t:sections.contact_form.presets.name",
+      "settings": {
+        "alignment": "center_center",
+        "heading": "Not sure where to begin?",
+        "heading_tag": "h2",
+        "heading_font_class": "fs-heading-2-base",
+        "text": "<p>If you have questions about coaching or choosing the right resource, you're welcome to reach out. I'm happy to help you find the right next step.</p>",
+        "show_recaptcha_terms": true,
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "enable_animation": true,
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "image_compare_wByP6P": {
+      "type": "image-compare",
+      "blocks": {
+        "image_rEzpei": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0710.jpg",
+            "focal_point": "image_presentation",
+            "filter_effect": "none",
+            "filter_amount": 100,
+            "color_overlay": "#000000",
+            "color_overlay_gradient": "",
+            "overlay_opacity": 40,
+            "show_label": true,
+            "text": "Before",
+            "text_position": "flex-start_flex-start",
+            "text_color": "#000000",
+            "text_container_color": "#ffffff"
+          }
+        },
+        "image_cAme4W": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0708.jpg",
+            "focal_point": "image_presentation",
+            "filter_effect": "none",
+            "filter_amount": 100,
+            "color_overlay": "#000000",
+            "color_overlay_gradient": "",
+            "overlay_opacity": 40,
+            "show_label": true,
+            "text": "After",
+            "text_position": "flex-end_flex-end",
+            "text_color": "#000000",
+            "text_container_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "image_rEzpei",
+        "image_cAme4W"
+      ],
+      "disabled": true,
+      "settings": {
+        "image_position": "below",
+        "aspect_ratio": "square",
+        "reveal_direction": "horizontal",
+        "image_max_width": 1400,
+        "slider_color": "#af847b",
+        "slider_arrows_color": "#ffffff",
+        "text_alignment": "center",
+        "heading": "transform your SPACE",
+        "heading_tag": "h2",
+        "heading_font_class": "fs-heading-2-base",
+        "subheading": "<p><em>Before</em> and <em>after</em> Atelier Chatelaine Design Services</p>",
+        "link": "",
+        "link_text": "",
+        "button_style": "btn--secondary",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_JHXDmr",
+    "custom_liquid_cqzREG",
+    "multi_column_g7kM7J",
+    "featured_product_tX38er",
+    "custom_liquid_WtTpK4",
+    "rich_text_mpFwWb",
+    "collection_list_grid_fibDwX",
+    "rich_text_NfBe68",
+    "testimonials_MTVnB6",
+    "contact_form_rpP4xe",
+    "main",
+    "image_compare_wByP6P"
+  ]
+}

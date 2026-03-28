@@ -1,0 +1,177 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_hero_6BH8Mf": {
+      "type": "image-hero",
+      "blocks": {
+        "heading_EagzK4": {
+          "type": "heading",
+          "settings": {
+            "title": "Contact the Atelier",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-display-2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_EagzK4"
+      ],
+      "settings": {
+        "image_aspect": "custom",
+        "desktop_height": 55,
+        "mobile_height": 50,
+        "image": "shopify://shop_images/stone-walls-in-irish-fields.jpg",
+        "focal_point": "image_presentation",
+        "mobile_focal_point": "image_presentation",
+        "media_link": "",
+        "text_position": "center_center",
+        "text_position_mobile": "center_center",
+        "text_color": "#f5f4f2",
+        "button_background_color": "#4b5335",
+        "button_text_color": "#f5f4f2",
+        "color_overlay": "#363732",
+        "color_overlay_gradient": "",
+        "overlay_opacity": 40,
+        "enable_animation": true,
+        "section_padding": "section--vertical-padding-none"
+      }
+    },
+    "rich-text-1": {
+      "type": "rich-text",
+      "blocks": {
+        "image_8QFC8n": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Artboard_4_2.png",
+            "image_size": 80,
+            "image_size_mobile": 80
+          }
+        },
+        "block-0": {
+          "type": "heading",
+          "settings": {
+            "title": "Hello, Bonjour!",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-1-base"
+          }
+        },
+        "block-1": {
+          "type": "spacer",
+          "settings": {
+            "space": 12
+          }
+        },
+        "block-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>If you have any questions or would like to set up a time to discuss a service, leave your details and a short message, and I'll get back to you as soon as possible.</p>",
+            "text_font_class": "fs-body-100"
+          }
+        }
+      },
+      "block_order": [
+        "image_8QFC8n",
+        "block-0",
+        "block-1",
+        "block-2"
+      ],
+      "settings": {
+        "alignment": "center_center",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 750
+      }
+    },
+    "contact-form": {
+      "type": "contact-form",
+      "blocks": {
+        "block-0": {
+          "type": "text",
+          "settings": {
+            "title": "Name",
+            "required": true,
+            "width": "half"
+          }
+        },
+        "block-1": {
+          "type": "email",
+          "settings": {
+            "title": "Email",
+            "width": "half"
+          }
+        },
+        "block-2": {
+          "type": "text",
+          "settings": {
+            "title": "Phone number",
+            "required": false,
+            "width": "full"
+          }
+        },
+        "block-3": {
+          "type": "text_area",
+          "settings": {
+            "title": "Message",
+            "placeholder": "Your message",
+            "required": true,
+            "height": 180,
+            "width": "full"
+          }
+        },
+        "block-4": {
+          "type": "submit",
+          "settings": {
+            "title": "SEND",
+            "size": "normal",
+            "full_width": true
+          }
+        }
+      },
+      "block_order": [
+        "block-0",
+        "block-1",
+        "block-2",
+        "block-3",
+        "block-4"
+      ],
+      "settings": {
+        "alignment": "center_center",
+        "heading": "Leave a Message",
+        "heading_tag": "h2",
+        "heading_font_class": "fs-heading-2-base",
+        "text": "",
+        "show_recaptcha_terms": true,
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 850
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "enable_animation": true,
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    }
+  },
+  "order": [
+    "image_hero_6BH8Mf",
+    "rich-text-1",
+    "contact-form",
+    "main"
+  ]
+}

@@ -1,0 +1,439 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_qznept": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_nq6Xkh": {
+          "type": "heading",
+          "settings": {
+            "title": "The Atelier",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-display-3"
+          }
+        },
+        "text_xUDQTw": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I built Atelier Chatelaine around a simple belief: that the objects we live with should mean something. Each piece I source carries real history, the craftsmanship of another era, made to last in a way that little is today. Choosing vintage is also choosing to opt out of the cycle of disposable things. This is a space for collectors, vintage sellers, and anyone drawn to older objects with genuine stories. The focus is not on trends or volume. It is on discernment, context, and choosing with intention.</p>",
+            "text_font_class": "fs-body-100"
+          }
+        }
+      },
+      "block_order": [
+        "heading_nq6Xkh",
+        "text_xUDQTw"
+      ],
+      "name": "t:sections.image_with_text.presets.name",
+      "settings": {
+        "image_position": "left",
+        "image": "shopify://shop_images/me-chatou-holding_picture.jpg",
+        "aspect_ratio": "square",
+        "focal_point": "image_presentation",
+        "image_caption": "",
+        "text_alignment": "left",
+        "show_small_image": false,
+        "image_small_aspect": "square",
+        "image_small_focal_point": "image_presentation",
+        "background_color": "#f5f4f2",
+        "text_color": "#363732",
+        "button_background_color": "#4b5335",
+        "button_text_color": "#f5f4f2",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "rich_text_imcUEX": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_pAt3Va": {
+          "type": "heading",
+          "settings": {
+            "title": "Why Atelier?",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-2-base"
+          }
+        },
+        "text_pzjExV": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The word \"atelier\" matters here. It suggests a working space, a practice, and an approach shaped over time.</p><p>What I share is grounded in real markets. Early mornings at brocantes. Quiet conversations with dealers. Regional routes that only make sense once you have walked them. It is knowledge earned slowly and shared clearly, so you can navigate this world of vintage and antiques with confidence.</p>",
+            "text_font_class": "fs-body-100"
+          }
+        }
+      },
+      "block_order": [
+        "heading_pAt3Va",
+        "text_pzjExV"
+      ],
+      "name": "t:sections.rich_text.presets.name",
+      "settings": {
+        "alignment": "center_left",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 800
+      }
+    },
+    "image_with_text_3AYAjE": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_TYafLX": {
+          "type": "heading",
+          "settings": {
+            "title": "The Guide",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-display-3"
+          }
+        },
+        "text_mdx6Ur": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I’m Kathy. I spend my time in England and France, learning on the ground, building relationships with dealers, and gaining access to the best places to source. I’ve learned that the difference between a hesitant buyer and a confident one is rarely about money or experience. More often, it comes down to access and understanding. Knowing where to go, how to move through a market, and what to look for once you’re there. That is what Atelier is built around. Whether you’re building a home with intention, growing a vintage business, or shopping with more confidence and less regret, you are in the right place.</p>",
+            "text_font_class": "fs-body-100"
+          }
+        },
+        "button_Fj4ewa": {
+          "type": "button",
+          "settings": {
+            "link": "/blogs/the-journal",
+            "link_text": "Read the Journal",
+            "button_style": "btn--primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_TYafLX",
+        "text_mdx6Ur",
+        "button_Fj4ewa"
+      ],
+      "name": "t:sections.image_with_text.presets.name",
+      "settings": {
+        "image_position": "right",
+        "image": "shopify://shop_images/me-provence-website1.webp",
+        "aspect_ratio": "square",
+        "focal_point": "image_presentation",
+        "image_caption": "",
+        "text_alignment": "left",
+        "show_small_image": false,
+        "image_small_aspect": "square",
+        "image_small_focal_point": "image_presentation",
+        "background_color": "#f9f8f6",
+        "text_color": "#363732",
+        "button_background_color": "#4b5335",
+        "button_text_color": "#f5f4f2",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "rich_text_yCdRan": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_jhdeFk": {
+          "type": "heading",
+          "settings": {
+            "title": "What Guides the Work",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-2-base"
+          }
+        },
+        "text_Tx8tNH": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Older objects deserve discernment.</p><p>They carry the marks of time, craftsmanship, and the lives they have passed through. Choosing them well means looking beyond impulse and novelty, and instead noticing the details that give a piece character and integrity.</p><p>The aim is not simply to collect, but to choose thoughtfully. To build homes and collections that feel layered, considered, and quietly meaningful over time.</p>",
+            "text_font_class": "fs-body-100"
+          }
+        }
+      },
+      "block_order": [
+        "heading_jhdeFk",
+        "text_Tx8tNH"
+      ],
+      "name": "t:sections.rich_text.presets.name",
+      "settings": {
+        "alignment": "center_left",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 800
+      }
+    },
+    "multi_column_9BmdzB": {
+      "type": "multi-column",
+      "blocks": {
+        "column_aWpdw8": {
+          "type": "column",
+          "settings": {
+            "accent": "",
+            "heading": "Shop",
+            "heading_tag": "h3",
+            "heading_font_class": "fs-heading-3-base",
+            "text": "<p></p><p>A rotating collection of antiques and vintage pieces sourced across European markets, chosen for craftsmanship, condition, and quiet presence.</p>",
+            "text_font_class": "fs-body-100",
+            "text_max_width": 94,
+            "link": "shopify://collections/all",
+            "link_text": "Shop the Current Collection",
+            "button_style": "btn--callout"
+          }
+        },
+        "column_wWGhCf": {
+          "type": "column",
+          "settings": {
+            "accent": "",
+            "heading": "Learn",
+            "heading_tag": "h3",
+            "heading_font_class": "fs-heading-3-base",
+            "text": "<p></p><p>Coaching and digital tools for collectors and vintage sellers who want clarity, stronger decision making, and a more informed approach to sourcing.</p>",
+            "text_font_class": "fs-body-100",
+            "text_max_width": 91,
+            "link": "shopify://pages/learn",
+            "link_text": "Explore Coaching",
+            "button_style": "btn--callout"
+          }
+        },
+        "column_WU3Gb8": {
+          "type": "column",
+          "settings": {
+            "accent": "",
+            "heading": "Experience",
+            "heading_tag": "h3",
+            "heading_font_class": "fs-heading-3-base",
+            "text": "<p></p><p>Buying trips, personalized sourcing support, and itineraries designed for those who want context, access, and on the ground guidance.</p>",
+            "text_font_class": "fs-body-100",
+            "text_max_width": 84,
+            "link": "shopify://pages/experiences",
+            "link_text": "View Experiences",
+            "button_style": "btn--callout"
+          }
+        }
+      },
+      "block_order": [
+        "column_aWpdw8",
+        "column_wWGhCf",
+        "column_WU3Gb8"
+      ],
+      "custom_css": [
+        ".multi-column__grid-item-text-container {display: flex; flex-direction: column; justify-content: space-between; height: 100%;}"
+      ],
+      "name": "t:sections.multi_column.presets.name",
+      "settings": {
+        "title": "The Atelier, in Three Parts",
+        "heading_tag": "h2",
+        "heading_font_class": "fs-heading-2-base",
+        "subheading": "",
+        "heading_alignment": "left",
+        "content_vertical_alignment": "top",
+        "content_background_padding": "large",
+        "columns": "3",
+        "column_spacing": 28,
+        "row_spacing": 28,
+        "column_alignment": "left",
+        "enable_slider_mobile": false,
+        "columns_mobile": "2",
+        "column_spacing_mobile": 20,
+        "row_spacing_mobile": 20,
+        "column_alignment_mobile": "left",
+        "background_behind_columns": true,
+        "background_color": "#dccbc6",
+        "text_color": "#363732",
+        "button_background_color": "#4b5335",
+        "button_text_color": "#f5f4f2",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "rich_text_rmpJ4j": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_DgRPQj": {
+          "type": "heading",
+          "settings": {
+            "title": "Work With Me",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-2-base"
+          }
+        },
+        "text_KwMD4P": {
+          "type": "text",
+          "settings": {
+            "text": "<p>For those seeking direct guidance, there are several ways we can work together.</p><p>Coaching provides private support for sourcing, pricing, and building a thoughtful vintage business with clarity and structure.</p><p>Personalized Buying Trips offer a private, tailored sourcing experience designed around your goals, whether you are buying for your business, a project, or your home.</p><p>Small group buying trips provide curated access to European markets, with practical guidance and insight throughout the experience.</p><p><a href=\"/pages/contact-us\">Start the conversation</a></p>",
+            "text_font_class": "fs-body-100"
+          }
+        }
+      },
+      "block_order": [
+        "heading_DgRPQj",
+        "text_KwMD4P"
+      ],
+      "custom_css": [
+        "/* Atelier Châtelaine - Clay background for editorial sections */.rich-text__wrapper,.rich-text-section,section[id*=\"rich_text\"] {background-color: #dccbc6 !important;}",
+        " /* Atelier Châtelaine - Parchment background for Work With Me section */section[id*=\"rich_text_rmpJ4j\"],section[id*=\"rich_text_rmpJ4j\"] .rich-text__wrapper {background-color: #f5f4f2 !important;}"
+      ],
+      "name": "t:sections.rich_text.presets.name",
+      "settings": {
+        "alignment": "center_left",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 800
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "enable_animation": true,
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "collapsible_row_list_GXka8x": {
+      "type": "collapsible-row-list",
+      "blocks": {
+        "item_eFYyEp": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "chat-empty",
+            "title": "Where do you source your vintage items?",
+            "text": "<p>This is an example of a response that you might give. It's good to be as thorough as possible in responses as that has a tendency to improve trust overall.</p>"
+          }
+        },
+        "item_x7wy73": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "chat-empty",
+            "title": "What is the difference between vintage and antique?",
+            "text": "<p>This is an example of a response that you might give. It's good to be as thorough as possible in responses as that has a tendency to improve trust overall.</p>"
+          }
+        },
+        "item_wHep96": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "chat-empty",
+            "title": "How do you authenticate your pieces?",
+            "text": "<p>This is an example of a response that you might give. It's good to be as thorough as possible in responses as that has a tendency to improve trust overall.</p>"
+          }
+        },
+        "item_DMKN8w": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "chat-empty",
+            "title": "Why are all of your items final sale?",
+            "text": "<p>This is an example of a response that you might give. It's good to be as thorough as possible in responses as that has a tendency to improve trust overall.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_eFYyEp",
+        "item_x7wy73",
+        "item_wHep96",
+        "item_DMKN8w"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Frequently Asked Questions",
+        "heading_tag": "h2",
+        "heading_font_class": "fs-heading-3-base",
+        "heading_alignment": "left",
+        "subheading": "",
+        "subheading_tag": "h3",
+        "subheading_font_class": "fs-heading-5-base",
+        "item_heading_font": "heading",
+        "auto_collapse_rows": false,
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "contact-form": {
+      "type": "contact-form",
+      "blocks": {
+        "block-0": {
+          "type": "text",
+          "settings": {
+            "title": "Name",
+            "required": true,
+            "width": "half"
+          }
+        },
+        "block-1": {
+          "type": "email",
+          "settings": {
+            "title": "Email",
+            "width": "half"
+          }
+        },
+        "block-3": {
+          "type": "text_area",
+          "settings": {
+            "title": "Message",
+            "placeholder": "Your message",
+            "required": true,
+            "height": 180,
+            "width": "full"
+          }
+        },
+        "block-4": {
+          "type": "submit",
+          "settings": {
+            "title": "SEND",
+            "size": "normal",
+            "full_width": true
+          }
+        }
+      },
+      "block_order": [
+        "block-0",
+        "block-1",
+        "block-3",
+        "block-4"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "alignment": "left_left",
+        "heading": "Get in Touch",
+        "heading_tag": "h2",
+        "heading_font_class": "fs-heading-2-base",
+        "text": "",
+        "show_recaptcha_terms": true,
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 550
+      }
+    }
+  },
+  "order": [
+    "image_with_text_qznept",
+    "rich_text_imcUEX",
+    "image_with_text_3AYAjE",
+    "rich_text_yCdRan",
+    "multi_column_9BmdzB",
+    "rich_text_rmpJ4j",
+    "main",
+    "collapsible_row_list_GXka8x",
+    "contact-form"
+  ]
+}

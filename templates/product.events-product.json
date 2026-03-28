@@ -1,0 +1,393 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product--default",
+      "blocks": {
+        "product_header": {
+          "type": "product_header",
+          "settings": {
+            "show_divider": false,
+            "show_vendor": false,
+            "show_sku": true,
+            "show_discount": true,
+            "discount_format": "percent_off",
+            "show_product_rating": false,
+            "show_sale_badge": true,
+            "show_custom_badges": true
+          }
+        },
+        "product_callouts_mini": {
+          "type": "product_callouts_mini",
+          "disabled": true,
+          "settings": {
+            "icon_1": "paper-airplane",
+            "text_1": "Seats filling fast!",
+            "icon_2": "paper-airplane",
+            "text_2": "",
+            "icon_3": "chat",
+            "text_3": "",
+            "icon_4": "none",
+            "text_4": "",
+            "icon_5": "none",
+            "text_5": "",
+            "icon_6": "none",
+            "text_6": ""
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "variant_popup_option": "Size",
+            "variant_popup_icon": "none",
+            "variant_popup_text": "Size guide",
+            "variant_popup_page": "",
+            "swatch_size": "medium",
+            "chip_layout": "2col"
+          }
+        },
+        "trip_terms_ac": {
+          "type": "trip_terms",
+          "settings": {
+            "deposit_notice": "<p><strong>Please note:</strong> The deposit you are about to pay is non-refundable. By completing this purchase you acknowledge and accept this condition.</p>",
+            "checkbox_label": "I understand that this deposit is non-refundable and secures my place on the trip. I agree to the",
+            "terms_link_text": "Terms + Conditions.",
+            "terms_page": "",
+            "error_message": "Please confirm you have read and agreed to the terms and conditions before continuing."
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "enable_sticky_atc_bar_desktop": false,
+            "enable_sticky_atc_bar_mobile": false,
+            "divider_width": "none"
+          }
+        },
+        "text_8RzXVw": {
+          "type": "text",
+          "settings": {
+            "text_font_class": "fs-body-100",
+            "text": "<h4>What's Included</h4>",
+            "column_placement": "right"
+          }
+        },
+        "product_callouts_GibdBL": {
+          "type": "product_callouts",
+          "settings": {
+            "title": "",
+            "title_tag": "h3",
+            "add_box": true,
+            "add_dividers": true,
+            "icon_1": "none",
+            "text_1": "<p><strong>Boutique Accommodation and Ground Transportation</strong></p>",
+            "icon_2": "none",
+            "text_2": "<p><strong>Breakfast, Light Lunch, and Dinner</strong></p>",
+            "icon_3": "none",
+            "text_3": "<p><strong>Curated Itinerary with Brocantes, Markets and Shop Visits</strong></p>",
+            "icon_4": "none",
+            "text_4": "<p><strong>Welcome Package</strong></p>",
+            "icon_5": "none",
+            "text_5": "<p><strong>Pre-Trip Planning and Support</strong></p>",
+            "icon_6": "none",
+            "text_6": "",
+            "display_as_collapsible_row": false,
+            "expand_by_default": false,
+            "icon": "none"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "title": "Description",
+            "title_tag": "h3",
+            "text_font_class": "fs-body-100",
+            "column_placement": "right",
+            "display_as_collapsible_row": true,
+            "expand_by_default": true,
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "product_header",
+        "product_callouts_mini",
+        "variant_picker",
+        "trip_terms_ac",
+        "buy_buttons",
+        "text_8RzXVw",
+        "product_callouts_GibdBL",
+        "description"
+      ],
+      "settings": {
+        "enable_sticky_product_details": true,
+        "show_breadcrumbs": false,
+        "show_navigation_buttons": false,
+        "auto_collapse_rows": false,
+        "show_featured_media_first": false,
+        "gallery_style": "list",
+        "gallery_style_mobile": "carousel",
+        "gallery_size": "medium",
+        "gallery_overflow": "never",
+        "enable_video_looping": true,
+        "enable_product_lightbox": true,
+        "image_aspect_ratio": "square",
+        "enable_multiple_variant_media": false,
+        "enable_mobile_carousel_looping": false,
+        "show_mobile_carousel_images_full_width": false,
+        "hide_mobile_carousel_dots": false,
+        "enable_gift_card_recipient": true,
+        "enable_animation": true
+      }
+    },
+    "rich_text_VB3rD4": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_meaTJh": {
+          "type": "heading",
+          "settings": {
+            "title": "Success Stories",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-2-base"
+          }
+        },
+        "text_6DEALC": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em>Kathy is like a walking, talking treasure map. She's organized, full of insider knowledge, and an absolute pro at sniffing out the best finds. I had a list of things I wanted, and she knew exactly where to go to track them down.</em></p><p><strong>Jocelyn</strong></p><p><em>A life experience... You made this trip everything I wished for and more! Loved every second... Can't wait for the next one.</em></p><p><strong>Becky</strong></p>",
+            "text_font_class": "fs-body-100"
+          }
+        }
+      },
+      "block_order": [
+        "heading_meaTJh",
+        "text_6DEALC"
+      ],
+      "name": "t:sections.rich_text.presets.name",
+      "settings": {
+        "alignment": "center_center",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "collapsible-row-list": {
+      "type": "collapsible-row-list",
+      "blocks": {
+        "item-1": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "Who is the Antiques Buying Trip for?",
+            "text": "<p>This trip is for anyone passionate about vintage and antiques. Whether you’re a reseller, collector, interior designer or creative entrepreneur, you’ll find inspiration and insider access to markets, dealers and trade-only events that will elevate your sourcing experience.</p>"
+          }
+        },
+        "item-2": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "Do I need experience buying abroad?",
+            "text": "<p>Not at all. This trip is perfect for both beginners and seasoned professionals. You’ll receive expert guidance throughout, from learning how to navigate fairs to negotiating with confidence and spotting the best finds.</p>"
+          }
+        },
+        "item-3": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "What’s not included?",
+            "text": "<p>You’ll arrange your own travel to and from the meeting point in France, travel insurance and the cost of any purchases or shipping fees you choose to incur.</p>"
+          }
+        },
+        "item-4": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "How many guests are on each trip?",
+            "text": "<p>This trip is intentionally small to keep the experience personal and relaxed. The group will be limited to a 6 person maximum, so you’ll have space to connect, source at your own pace and receive individual attention.</p>"
+          }
+        },
+        "item-5": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "Can I bring a guest with me?",
+            "text": "<p>Yes you can! Please note, each person attending the trip must reserve a spot to ensure accommodation and transport are arranged for everyone in the group. If you are planning on sharing a room with someone, your final bill will reflect our shared accommodation price. </p>"
+          }
+        },
+        "item_MztKim": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "How much walking is involved?",
+            "text": "<p>Markets and fairs often mean a fair bit of walking and standing, so comfortable shoes are essential. We’ll always move at a reasonable pace and build in time to rest, recharge and refuel. Please note, many French villages have uneven walking terrain, narrow stairs and limited parking, so walking is essential on this trip.</p>"
+          }
+        },
+        "item_y3JPPR": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "Is there free time on this trip?",
+            "text": "<p>Yes. While the itinerary is curated around sourcing, each day includes moments to slow down and simply enjoy being in France. You’ll have time to wander and explore the area.</p>"
+          }
+        },
+        "item_7KWx4i": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "How will I ship my purchases home?",
+            "text": "<p>Many guests choose to pack treasures in their luggage, and often bring an additional suitcase. For this trip, you are limited to 2 suitcases and a carry-on, to ensure adequate comfort while travelling.</p><p>If you are intending to purchase large amounts, there are a number of professional shippers in the area who can assist you. Due to documentation needs for moving products from France, we strongly suggest you connect with a shipper before travel, set up an account, understand the pricing, process and your specific responsibilities. Please inform the shipper you will be purchasing in Paris and Amiens.</p><p>Please reach out if you have any questions.</p>"
+          }
+        },
+        "item_x6EKzF": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "Can I choose to rent a car instead of riding with the group?",
+            "text": "<p>Yes. The coordination, cost and responsibility of this rental will be yours, if this is your choice. Ground transportation is included in your ticket, however, we recognize if you are extending your stay, it's often easier to rent a car for the entire trip. </p>"
+          }
+        },
+        "item_nwzffp": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "What is the cancellation policy?",
+            "text": "<p>Deposits are non-refundable. The remaining balance is due 60 days before travel and becomes non-refundable at that time, unless your place can be filled by another guest. Because these trips are booked far in advance with accommodation and vendor commitments, flexibility is limited, so travel insurance is essential.</p>"
+          }
+        },
+        "item_VihQ9J": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "What does a typical day look like?",
+            "text": "<p>Each day starts with breakfast. We’ll visit a brocante or selected dealers, explore nearby shops or towns, and enjoy French food and culture. Evenings are time to spend as you please. The pace is intentional, with time to soak in the charm of the country and the joy of the hunt.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item-1",
+        "item-2",
+        "item-3",
+        "item-4",
+        "item-5",
+        "item_MztKim",
+        "item_y3JPPR",
+        "item_7KWx4i",
+        "item_x6EKzF",
+        "item_nwzffp",
+        "item_VihQ9J"
+      ],
+      "settings": {
+        "title": "Frequently asked Questions",
+        "heading_tag": "h2",
+        "heading_font_class": "fs-heading-3-base",
+        "heading_alignment": "left",
+        "subheading": "",
+        "subheading_tag": "h3",
+        "subheading_font_class": "fs-heading-5-base",
+        "item_heading_font": "heading",
+        "auto_collapse_rows": false,
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 800
+      }
+    },
+    "recommendations": {
+      "type": "recommended-products",
+      "disabled": true,
+      "settings": {
+        "title": "Recommended products",
+        "heading_tag": "h2",
+        "subheading": "",
+        "maximum_products": 8,
+        "columns": "4",
+        "mobile_columns": "2",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "complete-the-look": {
+      "type": "complete-the-look",
+      "blocks": {
+        "product-1": {
+          "type": "product",
+          "settings": {
+            "product_item": "wine-cup-anthracite"
+          }
+        },
+        "product-2": {
+          "type": "product",
+          "settings": {
+            "product_item": ""
+          }
+        },
+        "product-3": {
+          "type": "product",
+          "settings": {
+            "product_item": ""
+          }
+        },
+        "product-4": {
+          "type": "product",
+          "settings": {
+            "product_item": ""
+          }
+        }
+      },
+      "block_order": [
+        "product-1",
+        "product-2",
+        "product-3",
+        "product-4"
+      ],
+      "disabled": true,
+      "settings": {
+        "video_loop": true,
+        "video_controls": false,
+        "image_position": "left",
+        "aspect_ratio": "portrait_alt",
+        "heading": "Complete the look",
+        "heading_tag": "h2",
+        "subheading": "<p>Use this section to highlight different products within an image</p>",
+        "link": "",
+        "link_text": "Shop now",
+        "button_style": "btn--callout",
+        "product_image_size": "small",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_VB3rD4",
+    "collapsible-row-list",
+    "recommendations",
+    "complete-the-look"
+  ]
+}

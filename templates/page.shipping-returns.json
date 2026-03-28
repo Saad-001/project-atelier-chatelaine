@@ -1,0 +1,60 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_hero_HNBpUQ": {
+      "type": "image-hero",
+      "blocks": {
+        "heading_7dEPYE": {
+          "type": "heading",
+          "settings": {
+            "title": "Shipping, Returns + Purchases",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-display-2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_7dEPYE"
+      ],
+      "settings": {
+        "image_aspect": "custom",
+        "desktop_height": 50,
+        "mobile_height": 60,
+        "image": "shopify://shop_images/DSC3581.jpg",
+        "focal_point": "image_presentation",
+        "mobile_focal_point": "image_presentation",
+        "media_link": "",
+        "text_position": "center_center",
+        "text_position_mobile": "center_center",
+        "text_color": "#f5f4f2",
+        "button_background_color": "#4b5335",
+        "button_text_color": "#f5f4f2",
+        "color_overlay": "#363732",
+        "color_overlay_gradient": "",
+        "overlay_opacity": 57,
+        "enable_animation": true,
+        "section_padding": "section--vertical-padding-none"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "enable_animation": true,
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    }
+  },
+  "order": [
+    "image_hero_HNBpUQ",
+    "main"
+  ]
+}

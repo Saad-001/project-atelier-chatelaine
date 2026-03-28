@@ -1,0 +1,434 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "enable_animation": true,
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "image_with_text_ganAza": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_7rtMxR": {
+          "type": "heading",
+          "settings": {
+            "title": "Experience European antique markets with insider access",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-display-3"
+          }
+        },
+        "subheading_D6XYjC": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "Sourcing abroad requires more than enthusiasm and a Google search. It requires context, relationships, cultural knowledge and understanding how markets truly function. Atelier offers three distinct ways to experience European sourcing: join a small-group buying trip, arrange a personalized private trip or travel independently with a structured itinerary, all built from lived market experience.",
+            "subheading_tag": "h3",
+            "subheading_font_class": "fs-heading-4-base"
+          }
+        }
+      },
+      "block_order": [
+        "heading_7rtMxR",
+        "subheading_D6XYjC"
+      ],
+      "name": "t:sections.image_with_text.presets.name",
+      "settings": {
+        "image_position": "left",
+        "image": "shopify://shop_images/UK_fair_landscape.jpg",
+        "aspect_ratio": "square",
+        "focal_point": "image_presentation",
+        "image_caption": "",
+        "text_alignment": "left",
+        "show_small_image": false,
+        "image_small_aspect": "square",
+        "image_small_focal_point": "image_presentation",
+        "background_color": "#f5f4f2",
+        "text_color": "#363732",
+        "button_background_color": "#6b705c",
+        "button_text_color": "#f5f4f2",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "multi_column_mJqCEJ": {
+      "type": "multi-column",
+      "blocks": {
+        "column_NVfRm9": {
+          "type": "column",
+          "settings": {
+            "accent": "",
+            "heading": "Small Group Buying Trips",
+            "heading_tag": "h3",
+            "heading_font_class": "fs-heading-4-base",
+            "text": "<p>Curated sourcing trips in select European markets. Ideal for vintage sellers, designers, and serious collectors who want structure, insight, and shared learning.</p>",
+            "text_font_class": "fs-body-100",
+            "text_max_width": 100,
+            "link": "",
+            "link_text": "",
+            "button_style": "btn--primary"
+          }
+        },
+        "column_M3gD4y": {
+          "type": "column",
+          "settings": {
+            "accent": "",
+            "heading": "Personalized Buying Trips",
+            "heading_tag": "h3",
+            "heading_font_class": "fs-heading-4-base",
+            "text": "<p>A private sourcing experience designed around your goals. One to one or small private groups. Focused, intentional, and tailored to what you are building or collecting.</p>",
+            "text_font_class": "fs-body-100",
+            "text_max_width": 100,
+            "link": "",
+            "link_text": "",
+            "button_style": "btn--primary"
+          }
+        },
+        "column_qMcTXY": {
+          "type": "column",
+          "settings": {
+            "accent": "",
+            "heading": "Personalized Itineraries",
+            "heading_tag": "h3",
+            "heading_font_class": "fs-heading-4-base",
+            "text": "<p>Carefully mapped sourcing routes through France or the UK for those who prefer to travel independently with clarity and preparation.</p>",
+            "text_font_class": "fs-body-100",
+            "text_max_width": 100,
+            "link": "",
+            "link_text": "",
+            "button_style": "btn--primary"
+          }
+        }
+      },
+      "block_order": [
+        "column_NVfRm9",
+        "column_M3gD4y",
+        "column_qMcTXY"
+      ],
+      "name": "t:sections.multi_column.presets.name",
+      "settings": {
+        "title": "Choose Your Path",
+        "heading_tag": "h2",
+        "heading_font_class": "fs-heading-2-base",
+        "subheading": "",
+        "heading_alignment": "center",
+        "content_vertical_alignment": "top",
+        "content_background_padding": "medium",
+        "columns": "3",
+        "column_spacing": 24,
+        "row_spacing": 28,
+        "column_alignment": "center",
+        "enable_slider_mobile": false,
+        "columns_mobile": "2",
+        "column_spacing_mobile": 20,
+        "row_spacing_mobile": 20,
+        "column_alignment_mobile": "left",
+        "background_behind_columns": false,
+        "background_color": "#dccbc6",
+        "text_color": "#363732",
+        "button_background_color": "#000000",
+        "button_text_color": "#ffffff",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "rich_text_XPiEdV": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_bfaTUw": {
+          "type": "heading",
+          "settings": {
+            "title": "A different way to source",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-2-base"
+          }
+        },
+        "text_WPnbM9": {
+          "type": "text",
+          "settings": {
+            "text": "<p>These experiences are not sightseeing tours. They are built around real sourcing. Regional brocantes. Dealer networks. Rural buying routes. The kind of markets that require context to navigate well.</p><p>But sourcing does not happen in isolation.</p><p>It unfolds within the rhythm of a place. Early mornings at market followed by long lunches in traditional cafés. Evenings spent reviewing purchases beside a roaring fire in winter, or walking through abundant gardens in summer light. Charming local accommodation. Food that reflects the region. Time to absorb what you are seeing and buying.</p><p>The goal is not simply to acquire pieces. It is to understand where they come from, how they live within their landscape, and how to move through that landscape with confidence and ease.</p>",
+            "text_font_class": "fs-body-100"
+          }
+        }
+      },
+      "block_order": [
+        "heading_bfaTUw",
+        "text_WPnbM9"
+      ],
+      "name": "t:sections.rich_text.presets.name",
+      "settings": {
+        "alignment": "center_left",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "custom_liquid_TCD7tX": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom_liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<style>\n  .custom-divider {\n    width: 70%;\n    margin: 0 auto;\n    border: none;\n    border-top: 1px solid #363732;\n  }\n</style>\n<hr class=\"custom-divider\">",
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "rich_text_Rwraq9": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_TEBY9w": {
+          "type": "heading",
+          "settings": {
+            "title": "Atelier Buying Trips",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-2-base"
+          }
+        },
+        "text_NQgUXW": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Travel alongside me through some of Europe’s most remarkable antique markets, brocantes, and dealer spaces on small, curated group buying trips. These curated buying trips blend the thrill of discovery with hands-on sourcing experience, while also offering the chance to experience the charm of the places we visit.</p><p>Along the way, you’ll learn how to evaluate condition, understand pricing, build relationships with dealers, and make thoughtful buying decisions with confidence. Between markets, we explore beautiful towns and villages, enjoy memorable meals and authentic stays, and experience the culture that makes sourcing in Europe so special.</p>",
+            "text_font_class": "fs-body-100"
+          }
+        }
+      },
+      "block_order": [
+        "heading_TEBY9w",
+        "text_NQgUXW"
+      ],
+      "name": "t:sections.rich_text.presets.name",
+      "settings": {
+        "alignment": "center_left",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "featured_collection_grid_RCLpcV": {
+      "type": "featured-collection-grid",
+      "blocks": {
+        "collection_B4VQJC": {
+          "type": "collection",
+          "settings": {
+            "collection": "buying-trips"
+          }
+        }
+      },
+      "block_order": [
+        "collection_B4VQJC"
+      ],
+      "name": "t:sections.featured_collection_grid.presets.name",
+      "settings": {
+        "heading": "Featured collection",
+        "heading_tag": "h2",
+        "subheading": "",
+        "link": "",
+        "link_text": "",
+        "button_style": "btn--callout",
+        "maximum_products": 3,
+        "columns": "2",
+        "mobile_columns": "2",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "image_with_text_jFy4Br": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_rmw7hV": {
+          "type": "heading",
+          "settings": {
+            "title": "Private Buying Trips",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-display-3"
+          }
+        },
+        "subheading_CH4Ajr": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "For those who prefer a more personalized experience, Private Buying Trips offer the opportunity to source alongside me in a one-to-one setting. These bespoke journeys are designed around your interests and the type of pieces you hope to find. Together we explore carefully selected markets and dealer spaces, with guidance on evaluating condition, understanding pricing, and navigating the European antiques world.",
+            "subheading_tag": "h3",
+            "subheading_font_class": "fs-heading-4-base"
+          }
+        },
+        "button_JmHFDB": {
+          "type": "button",
+          "settings": {
+            "link": "/pages/contact-us",
+            "link_text": "Inquire About a Private Buying Trip",
+            "button_style": "btn--callout"
+          }
+        }
+      },
+      "block_order": [
+        "heading_rmw7hV",
+        "subheading_CH4Ajr",
+        "button_JmHFDB"
+      ],
+      "name": "t:sections.image_with_text.presets.name",
+      "settings": {
+        "image_position": "right",
+        "image": "shopify://shop_images/French_country_village_street_2e78fb97-5225-4b32-bf06-72a16b2cbada.jpg",
+        "aspect_ratio": "square",
+        "focal_point": "image_presentation",
+        "image_caption": "",
+        "text_alignment": "left",
+        "show_small_image": false,
+        "image_small_aspect": "square",
+        "image_small_focal_point": "image_presentation",
+        "background_color": "#dccbc6",
+        "text_color": "#363732",
+        "button_background_color": "#6b705c",
+        "button_text_color": "#f5f4f2",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "rich_text_D3jgf9": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_JREkBy": {
+          "type": "heading",
+          "settings": {
+            "title": "The 3-Day Atelier Itinerary",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-3-base"
+          }
+        },
+        "text_eqm8hR": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A thoughtfully designed guide for those who prefer to travel independently.</p><p>The 3-Day Atelier Itinerary offers a carefully mapped route through markets, antique shops, and regional buying districts in France or the UK, tailored to the dates and region you plan to visit.</p><p>Instead of arriving unsure where to begin, you'll have a clear plan built from years of sourcing experience. You'll know where to go, how to move through the markets, and which places are truly worth your time.</p><p>Looking to extend your trip? Custom itinerary extensions are also available for longer journeys.</p><p><a href=\"/pages/contact-us\">Inquire about a Custom Extension</a></p>",
+            "text_font_class": "fs-body-100"
+          }
+        }
+      },
+      "block_order": [
+        "heading_JREkBy",
+        "text_eqm8hR"
+      ],
+      "name": "t:sections.rich_text.presets.name",
+      "settings": {
+        "alignment": "center_left",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "newsletter_wDYxC9": {
+      "type": "newsletter",
+      "blocks": {
+        "spacer_fYJqbe": {
+          "type": "spacer",
+          "settings": {
+            "space": 60
+          }
+        },
+        "heading_DnUxCd": {
+          "type": "heading",
+          "settings": {
+            "title": "2027 Buying Trips",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-3-base"
+          }
+        },
+        "text_dqbUtT": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A small note for those already thinking ahead.</p><p>If you would like to be the first to hear about upcoming buying trips, you can join the waitlist below. These trips are intentionally small, and early access is often the best way to secure a place.</p>",
+            "text_font_class": "fs-body-100"
+          }
+        },
+        "spacer_JgDUyg": {
+          "type": "spacer",
+          "settings": {
+            "space": 4
+          }
+        },
+        "newsletter_signup_HECFbq": {
+          "type": "newsletter_signup",
+          "settings": {
+            "enable_collect_customer_name": false,
+            "signup_link_text": "Join the Waitlist"
+          }
+        },
+        "spacer_tNyK9K": {
+          "type": "spacer",
+          "settings": {
+            "space": 60
+          }
+        }
+      },
+      "block_order": [
+        "spacer_fYJqbe",
+        "heading_DnUxCd",
+        "text_dqbUtT",
+        "spacer_JgDUyg",
+        "newsletter_signup_HECFbq",
+        "spacer_tNyK9K"
+      ],
+      "disabled": true,
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "alignment": "center",
+        "focal_point": "image_presentation",
+        "focal_point_mobile": "image_presentation",
+        "background_color": "#dccbc6",
+        "text_color": "#363732",
+        "input_color": "#363732",
+        "input_background": "#f5f4f2",
+        "button_background_color": "#6b705c",
+        "button_text_color": "#f5f4f2",
+        "color_overlay": "#000000",
+        "color_overlay_gradient": "",
+        "overlay_opacity": 0,
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "custom_liquid_6q7T44": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom_liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"klaviyo-form-RgAYdt\"></div>",
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_ganAza",
+    "multi_column_mJqCEJ",
+    "rich_text_XPiEdV",
+    "custom_liquid_TCD7tX",
+    "rich_text_Rwraq9",
+    "featured_collection_grid_RCLpcV",
+    "image_with_text_jFy4Br",
+    "rich_text_D3jgf9",
+    "newsletter_wDYxC9",
+    "custom_liquid_6q7T44"
+  ]
+}

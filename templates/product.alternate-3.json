@@ -1,0 +1,435 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product--default",
+      "blocks": {
+        "product_header": {
+          "type": "product_header",
+          "settings": {
+            "show_divider": false,
+            "show_vendor": false,
+            "show_sku": true,
+            "show_discount": true,
+            "discount_format": "percent_off",
+            "show_product_rating": false,
+            "show_sale_badge": true,
+            "show_custom_badges": true
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {
+            "show_labels": true
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "variant_popup_option": "Size",
+            "variant_popup_icon": "none",
+            "variant_popup_text": "Size guide",
+            "variant_popup_page": "",
+            "swatch_size": "medium",
+            "chip_layout": "3col"
+          }
+        },
+        "trip_terms_ac": {
+          "type": "trip_terms",
+          "settings": {
+            "deposit_notice": "<p><strong>Please note:</strong> The deposit you are about to pay is non-refundable. By completing this purchase you acknowledge and accept this condition.</p>",
+            "checkbox_label": "I understand that this deposit is non-refundable and secures my place on the trip. I agree to the",
+            "terms_link_text": "Terms + Conditions.",
+            "terms_page": "",
+            "error_message": "Please confirm you have read and agreed to the terms and conditions before continuing."
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "enable_sticky_atc_bar_desktop": false,
+            "enable_sticky_atc_bar_mobile": false,
+            "divider_width": "none"
+          }
+        },
+        "product_callouts": {
+          "type": "product_callouts",
+          "settings": {
+            "title": "What's Included",
+            "title_tag": "h3",
+            "add_box": true,
+            "add_dividers": true,
+            "icon_1": "none",
+            "text_1": "<p><strong>Boutique Accommodations and Ground Transportation</strong></p>",
+            "icon_2": "none",
+            "text_2": "<p><strong>Breakfast, Light Lunch , and Dinner</strong></p>",
+            "icon_3": "none",
+            "text_3": "<p><strong>Fair Trade Access Passes</strong></p>",
+            "icon_4": "none",
+            "text_4": "<p><strong>Curated Dealer and Shop Visits</strong></p>",
+            "icon_5": "none",
+            "text_5": "<p><strong>Introduction to our Trusted Shipping Partner</strong></p>",
+            "icon_6": "none",
+            "text_6": "<p><strong>Ongoing Support and a Welcome Pack for Travel</strong></p>",
+            "display_as_collapsible_row": false,
+            "expand_by_default": false,
+            "icon": "none"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "title": "Description",
+            "title_tag": "h3",
+            "text_font_class": "fs-body-100",
+            "column_placement": "right",
+            "display_as_collapsible_row": false,
+            "expand_by_default": false,
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "product_header",
+        "quantity_selector",
+        "variant_picker",
+        "trip_terms_ac",
+        "buy_buttons",
+        "product_callouts",
+        "description"
+      ],
+      "settings": {
+        "enable_sticky_product_details": true,
+        "show_breadcrumbs": false,
+        "show_navigation_buttons": false,
+        "auto_collapse_rows": false,
+        "show_featured_media_first": false,
+        "gallery_style": "list",
+        "gallery_style_mobile": "carousel",
+        "gallery_size": "medium",
+        "gallery_overflow": "3",
+        "enable_video_looping": true,
+        "enable_product_lightbox": true,
+        "image_aspect_ratio": "square",
+        "enable_multiple_variant_media": false,
+        "enable_mobile_carousel_looping": false,
+        "show_mobile_carousel_images_full_width": false,
+        "hide_mobile_carousel_dots": false,
+        "enable_gift_card_recipient": true,
+        "enable_animation": true
+      }
+    },
+    "rich_text_adpXNm": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_NjbXCM": {
+          "type": "heading",
+          "settings": {
+            "title": "Success Stories",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-2-base"
+          }
+        },
+        "text_gkg6PE": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em>Being on this trip with you, meeting and picking with other businesses, and listening to your words of wisdom about how to shop in England was the highlight of 2025. I will be back and can't wait!</em></p><p><strong>Rachel</strong></p><p><em>Feeling so happy as I return home from a memorable trip with Kathy from Atelier. I have no words that match these feelings, just to say this was a gift of epic proportions.</em></p><p><strong>Rebecca</strong></p>",
+            "text_font_class": "fs-body-100"
+          }
+        }
+      },
+      "block_order": [
+        "heading_NjbXCM",
+        "text_gkg6PE"
+      ],
+      "name": "t:sections.rich_text.presets.name",
+      "settings": {
+        "alignment": "center_center",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "collapsible_row_list_WDiWVg": {
+      "type": "collapsible-row-list",
+      "blocks": {
+        "item_kz8B8H": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "Do I need prior experience?",
+            "text": "<p>No. Both emerging and experienced buyers benefit from the strategy and access provided.</p>"
+          }
+        },
+        "item_AimENW": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "How does payment work?",
+            "text": "<p>A $1995 non-refundable deposit secures your place. The remaining balance is automatically collected 60 days before departure.</p>"
+          }
+        },
+        "item_wPj7A4": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "What is not included?",
+            "text": "<p>Flights, travel insurance, personal purchases and shipping costs.</p>"
+          }
+        },
+        "item_TRQ6QY": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "Can I bring a guest with me?",
+            "text": "<p>Yes you can! Please note, each person attending the trip must reserve a spot to ensure accommodation and transport are arranged for everyone in the group. If you are planning on sharing a room with someone, your final bill will reflect our shared accommodation price. </p>"
+          }
+        },
+        "item_BqJ8cL": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "How much walking is involved?",
+            "text": "<p>Markets and villages require steady walking, often on uneven surfaces like cobblestones or grass fields. Comfortable footwear is essential.</p>"
+          }
+        },
+        "item_BxYzwq": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "Can I extend my stay in England?",
+            "text": "<p>Yes. You’re welcome to arrive early or stay longer. You are responsible for your own arrangements outside the official trip dates.</p>"
+          }
+        },
+        "item_4W8nkq": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "Can I choose to rent a car instead of riding with the group?",
+            "text": "<p>Yes. The coordination, cost and responsibility of this rental will be yours, if this is your choice. Ground transportation is included in your ticket, however, we recognize if you are extending your stay, it's often easier to rent a car for the entire trip. </p>"
+          }
+        },
+        "item_EeAd6Y": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "How do I ship purchases home?",
+            "text": "<p>Many people bring an extra suitcase inside their travel suitcase to transport treasures back home. For those wishing to purchase more than that, we can connect you to our trusted shipping partner. Just advise Kathy after you secure your seat and she will make the connection for you!</p>"
+          }
+        },
+        "item_FbXJic": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "How many guests attend each trip?",
+            "text": "<p>This is what makes the difference! Our trips are designed for small group settings of 4 - 6 guests per trip. We prioritize connection, support and guidance.</p>"
+          }
+        },
+        "item_xY8iMc": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "What is the cancellation policy?",
+            "text": "<p>Deposits are non-refundable. The remaining balance is due 60 days before travel and becomes non-refundable at that time, unless your place can be filled by another guest. Because these trips are booked far in advance with accommodation and vendor commitments, flexibility is limited, so travel insurance is essential.</p>"
+          }
+        },
+        "item_LRha8K": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "What does a typical day look like?",
+            "text": "<p>Each day starts with breakfast. We’ll visit the main fair or selected dealers, explore nearby shops or towns, and enjoy the English countryside. Evenings are for good food and time to spend as you please. The pace is intentional, with time to soak in the charm of the countryside and the joy of the hunt.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_kz8B8H",
+        "item_AimENW",
+        "item_wPj7A4",
+        "item_TRQ6QY",
+        "item_BqJ8cL",
+        "item_BxYzwq",
+        "item_4W8nkq",
+        "item_EeAd6Y",
+        "item_FbXJic",
+        "item_xY8iMc",
+        "item_LRha8K"
+      ],
+      "name": "t:sections.collapsible_row_list.presets.name",
+      "settings": {
+        "title": "Frequently asked questions",
+        "heading_tag": "h2",
+        "heading_font_class": "fs-heading-3-base",
+        "heading_alignment": "center",
+        "subheading": "",
+        "subheading_tag": "h3",
+        "subheading_font_class": "fs-heading-5-base",
+        "item_heading_font": "heading",
+        "auto_collapse_rows": false,
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "product_tabs": {
+      "type": "product-tabs",
+      "blocks": {
+        "product_description": {
+          "type": "product_description",
+          "disabled": true,
+          "settings": {
+            "tab_heading": "Product description",
+            "heading": "Product description",
+            "heading_font_class": "fs-heading-4-base",
+            "heading_tag": "h3",
+            "text_font_class": "fs-body-100",
+            "content_width": "custom",
+            "text_max_width": 700
+          }
+        },
+        "one_column": {
+          "type": "one_column",
+          "settings": {
+            "tab_heading": "One column tab",
+            "heading_column_1": "One column tab",
+            "heading_font_class_column_1": "fs-heading-4-base",
+            "heading_tag_column_1": "h3",
+            "text_column_1": "<p>Add your tab content here.</p>",
+            "page_for_content_column_1": "",
+            "custom_liquid_column_1": "",
+            "text_font_class_column_1": "fs-body-100",
+            "content_width": "custom",
+            "text_max_width": 700,
+            "image_width_column_1": 100,
+            "image_position_column_1": "above_text"
+          }
+        },
+        "two_column_tab": {
+          "type": "two_column_tab",
+          "settings": {
+            "tab_heading": "Two column tab",
+            "content_vertical_alignment": "top",
+            "column_spacing": 28,
+            "heading_column_1": "First column",
+            "heading_font_class_column_1": "fs-heading-4-base",
+            "heading_tag_column_1": "h3",
+            "text_column_1": "<p>Add your tab content here.</p>",
+            "page_for_content_column_1": "",
+            "custom_liquid_column_1": "",
+            "text_font_class_column_1": "fs-body-100",
+            "image_width_column_1": 100,
+            "image_position_column_1": "above_text",
+            "heading_column_2": "Second column",
+            "heading_font_class_column_2": "fs-heading-4-base",
+            "heading_tag_column_2": "h3",
+            "text_column_2": "<p>Add your tab content here.</p>",
+            "page_for_content_column_2": "",
+            "custom_liquid_column_2": "",
+            "text_font_class_column_2": "fs-body-100",
+            "image_width_column_2": 100,
+            "image_position_column_2": "above_text"
+          }
+        },
+        "three_column_tab": {
+          "type": "three_column_tab",
+          "settings": {
+            "tab_heading": "Three column tab",
+            "content_vertical_alignment": "top",
+            "column_spacing": 28,
+            "heading_column_1": "First column",
+            "heading_font_class_column_1": "fs-heading-4-base",
+            "heading_tag_column_1": "h3",
+            "text_column_1": "<p>Add your tab content here.</p>",
+            "page_for_content_column_1": "",
+            "custom_liquid_column_1": "",
+            "text_font_class_column_1": "fs-body-100",
+            "image_width_column_1": 100,
+            "image_position_column_1": "above_text",
+            "heading_column_2": "Second column",
+            "heading_font_class_column_2": "fs-heading-4-base",
+            "heading_tag_column_2": "h3",
+            "text_column_2": "<p>Add your tab content here.</p>",
+            "page_for_content_column_2": "",
+            "custom_liquid_column_2": "",
+            "text_font_class_column_2": "fs-body-100",
+            "image_width_column_2": 100,
+            "image_position_column_2": "above_text",
+            "heading_column_3": "Third column",
+            "heading_font_class_column_3": "fs-heading-4-base",
+            "heading_tag_column_3": "h3",
+            "text_column_3": "<p>Add your tab content here.</p>",
+            "page_for_content_column_3": "",
+            "custom_liquid_column_3": "",
+            "text_font_class_column_3": "fs-body-100",
+            "image_width_column_3": 100,
+            "image_position_column_3": "above_text"
+          }
+        }
+      },
+      "block_order": [
+        "product_description",
+        "one_column",
+        "two_column_tab",
+        "three_column_tab"
+      ],
+      "disabled": true,
+      "settings": {
+        "tab_alignment": "left",
+        "tab_spacing": 40,
+        "font_choice": "ff-heading",
+        "tab_font_size": "fs-body-150",
+        "auto_collapse_rows": false,
+        "background_color": "",
+        "text_color": "#000000",
+        "enable_animation": true,
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "recommendations": {
+      "type": "recommended-products",
+      "disabled": true,
+      "settings": {
+        "title": "Recommended products",
+        "heading_tag": "h2",
+        "subheading": "",
+        "maximum_products": 8,
+        "columns": "4",
+        "mobile_columns": "2",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_adpXNm",
+    "collapsible_row_list_WDiWVg",
+    "product_tabs",
+    "recommendations"
+  ]
+}

@@ -1,0 +1,229 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_nbBnnd": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_jKVHqb": {
+          "type": "heading",
+          "settings": {
+            "title": "Journal",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-1-base"
+          }
+        },
+        "subheading_RVjMDm": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "My notes on sourcing, collecting and navigating the vintage world with intention.          Musings meant to inspire.",
+            "subheading_tag": "h3",
+            "subheading_font_class": "fs-heading-5-base"
+          }
+        }
+      },
+      "block_order": [
+        "heading_jKVHqb",
+        "subheading_RVjMDm"
+      ],
+      "name": "t:sections.image_with_text.presets.name",
+      "settings": {
+        "image_position": "left",
+        "image": "shopify://shop_images/French_chateau_outside.jpg",
+        "aspect_ratio": "square",
+        "focal_point": "image_presentation",
+        "image_caption": "",
+        "text_alignment": "left",
+        "show_small_image": false,
+        "image_small_aspect": "square",
+        "image_small_focal_point": "image_presentation",
+        "background_color": "#f5f4f2",
+        "text_color": "#363732",
+        "button_background_color": "#4b5335",
+        "button_text_color": "#f5f4f2",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "image_with_text_wFzxx3": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_kDQLXB": {
+          "type": "heading",
+          "settings": {
+            "title": "Featured",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-1-base"
+          }
+        },
+        "subheading_aDVBnt": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "From time to time, a piece stands out for its depth or timeliness. This featured article explores the nuances of sourcing, collecting and navigating the vintage world with greater understanding.",
+            "subheading_tag": "h3",
+            "subheading_font_class": "fs-heading-5-base"
+          }
+        },
+        "button_xYEjiM": {
+          "type": "button",
+          "settings": {
+            "link": "shopify://blogs/the-journal/exploring-england-through-antiques-our-2026-buying-trip",
+            "link_text": "Begin here",
+            "button_style": "btn--secondary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_kDQLXB",
+        "subheading_aDVBnt",
+        "button_xYEjiM"
+      ],
+      "name": "t:sections.image_with_text.presets.name",
+      "settings": {
+        "image_position": "right",
+        "image": "shopify://shop_images/French_letters_napoleon.jpg",
+        "aspect_ratio": "square",
+        "focal_point": "image_presentation",
+        "image_caption": "",
+        "text_alignment": "left",
+        "show_small_image": false,
+        "image_small_aspect": "square",
+        "image_small_focal_point": "image_presentation",
+        "background_color": "#dccbc6",
+        "text_color": "#363732",
+        "button_background_color": "#4b5335",
+        "button_text_color": "#f5f4f2",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "blog_posts_CxxBkp": {
+      "type": "blog-posts",
+      "name": "t:sections.blog_posts.presets.name",
+      "settings": {
+        "heading": "More from the Journal",
+        "heading_tag": "h2",
+        "subheading": "",
+        "link": "",
+        "link_text": "",
+        "button_style": "btn--callout",
+        "display_type": "all",
+        "blog": "the-journal",
+        "max_articles": 6,
+        "show_tags": true,
+        "show_author": true,
+        "show_date": true,
+        "show_excerpt": true,
+        "show_featured_image": true,
+        "aspect_ratio": "square",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "newsletter_9gcKCj": {
+      "type": "newsletter",
+      "blocks": {
+        "spacer_Yf77FQ": {
+          "type": "spacer",
+          "settings": {
+            "space": 24
+          }
+        },
+        "heading_UwPpgy": {
+          "type": "heading",
+          "settings": {
+            "title": "NOTES FROM THE FIELD",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-3-base"
+          }
+        },
+        "text_RhPtQW": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Subscribe to receive curated stories from our sourcing trips, interior styling insights and behind-the-scenes moments from the Atelier.</p>",
+            "text_font_class": "fs-body-75"
+          }
+        },
+        "spacer_C6pgtG": {
+          "type": "spacer",
+          "settings": {
+            "space": 4
+          }
+        },
+        "newsletter_signup_aNeBUK": {
+          "type": "newsletter_signup",
+          "settings": {
+            "enable_collect_customer_name": false,
+            "signup_link_text": "Subscribe"
+          }
+        },
+        "spacer_CVqYaL": {
+          "type": "spacer",
+          "settings": {
+            "space": 4
+          }
+        }
+      },
+      "block_order": [
+        "spacer_Yf77FQ",
+        "heading_UwPpgy",
+        "text_RhPtQW",
+        "spacer_C6pgtG",
+        "newsletter_signup_aNeBUK",
+        "spacer_CVqYaL"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "alignment": "center",
+        "focal_point": "image_presentation",
+        "focal_point_mobile": "image_presentation",
+        "background_color": "#dccbc6",
+        "text_color": "#363732",
+        "input_color": "#363732",
+        "input_background": "#f5f4f2",
+        "button_background_color": "#4b5335",
+        "button_text_color": "#f5f4f2",
+        "color_overlay": "#000000",
+        "color_overlay_gradient": "",
+        "overlay_opacity": 0,
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "main": {
+      "type": "main-blog",
+      "disabled": true,
+      "settings": {
+        "show_tag_nav": false,
+        "article_per_page": 12,
+        "show_tags": false,
+        "show_author": false,
+        "show_date": true,
+        "show_excerpt": true,
+        "show_featured_image": true,
+        "aspect_ratio": "landscape",
+        "enable_animation": true
+      }
+    }
+  },
+  "order": [
+    "image_with_text_nbBnnd",
+    "image_with_text_wFzxx3",
+    "blog_posts_CxxBkp",
+    "newsletter_9gcKCj",
+    "main"
+  ]
+}

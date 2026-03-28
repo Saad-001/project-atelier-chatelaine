@@ -1,0 +1,516 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "enable_animation": true,
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "image_hero_zRFTyX": {
+      "type": "image-hero",
+      "blocks": {
+        "accent_GR8pUW": {
+          "type": "accent",
+          "settings": {
+            "accent": ""
+          }
+        },
+        "heading_raMqQF": {
+          "type": "heading",
+          "settings": {
+            "title": "Coaching Packages",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-display-2"
+          }
+        },
+        "text_U77y3B": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Strategic Coaching for Vintage Entrepreneurs</p>",
+            "text_font_class": "fs-body-100"
+          }
+        }
+      },
+      "block_order": [
+        "accent_GR8pUW",
+        "heading_raMqQF",
+        "text_U77y3B"
+      ],
+      "settings": {
+        "image_aspect": "custom",
+        "desktop_height": 50,
+        "mobile_height": 50,
+        "image": "shopify://shop_images/6ABEB790-7497-45E6-BD83-8DD313F7777E.jpg",
+        "focal_point": "center",
+        "mobile_focal_point": "image_presentation",
+        "media_link": "",
+        "text_position": "center_center",
+        "text_position_mobile": "center_center",
+        "text_color": "#f8f5f1",
+        "button_background_color": "#ffffff",
+        "button_text_color": "#000000",
+        "color_overlay": "#000000",
+        "color_overlay_gradient": "",
+        "overlay_opacity": 40,
+        "enable_animation": true,
+        "section_padding": "section--vertical-padding-none"
+      }
+    },
+    "rich-text-1": {
+      "type": "rich-text",
+      "blocks": {
+        "image_XDLbqh": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Artboard_4_2.png",
+            "image_size": 90,
+            "image_size_mobile": 100
+          }
+        },
+        "image_dLMddB": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/3.png",
+            "image_size": 130,
+            "image_size_mobile": 50
+          }
+        },
+        "block-0": {
+          "type": "text",
+          "settings": {
+            "text": "<h3>Build your business with focus, intention and momentum.</h3><p>This is for the vintage seller who’s ready to stop winging it.<br/><br/>You’ve got the eye, the passion, the creativity—but you want structure. You want strategy. You want to turn this into something sustainable, profitable and most importantly, <em>you</em>.</p><p>Whether you’re in your first year or a few years in, this coaching package supports you through intentional growth, confident decision-making and long-term planning without losing the heart of why you started.</p>",
+            "text_font_class": "fs-body-200"
+          }
+        },
+        "block-1": {
+          "type": "spacer",
+          "settings": {
+            "space": 20
+          }
+        },
+        "block-3": {
+          "type": "spacer",
+          "settings": {
+            "space": 4
+          }
+        }
+      },
+      "block_order": [
+        "image_XDLbqh",
+        "image_dLMddB",
+        "block-0",
+        "block-1",
+        "block-3"
+      ],
+      "settings": {
+        "alignment": "center_center",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 650
+      }
+    },
+    "image-with-text-1": {
+      "type": "image-with-text",
+      "blocks": {
+        "block-0": {
+          "type": "heading",
+          "settings": {
+            "title": "This Isn’t a Mentorship. It’s a Partnership.",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-1-base"
+          }
+        },
+        "block-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I’m not here to tell you what to do from a script.<br/><br/>I’m here to help you build what <em>you</em> actually want—whether that’s a full-time vintage brand, a side income that supports your lifestyle or simply more ease and clarity around the decisions you're making.</p><p>We’ll focus on your goals, your style, your next step and I’ll be your strategic support system the entire way through.</p><p>No fluff. No filler. Just clarity and progress.</p><p><strong>Who It’s For</strong></p><p>Vintage sellers or those looking to build a vintage business</p><p>Creatives who want structure without burning out</p><p>Entrepreneurs who crave support, feedback and honest conversation</p><p>Anyone tired of doing it all alone</p><p>You don’t need to be further along, you just need to be ready to take the next step with intention.</p>",
+            "text_font_class": "fs-body-100"
+          }
+        },
+        "block-1": {
+          "type": "button",
+          "settings": {
+            "link": "shopify://products/the-art-of-the-hunt-how-to-slay-any-french-brocante-or-vintage-market",
+            "link_text": "Coming Soon",
+            "button_style": "btn--primary"
+          }
+        }
+      },
+      "block_order": [
+        "block-0",
+        "block-2",
+        "block-1"
+      ],
+      "settings": {
+        "image_position": "right",
+        "image": "shopify://shop_images/antique_frames.jpg",
+        "aspect_ratio": "square",
+        "focal_point": "image_presentation",
+        "image_caption": "",
+        "text_alignment": "left",
+        "show_small_image": false,
+        "image_small_focal_point": "center",
+        "background_color": "#f8f5f1",
+        "text_color": "#000000",
+        "button_background_color": "#af847b",
+        "button_text_color": "#f8f5f1",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-only"
+      }
+    },
+    "image_with_text_dQ8Ap7": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_6jXbBK": {
+          "type": "heading",
+          "settings": {
+            "title": "What’s Included",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-1-base"
+          }
+        },
+        "text_YR9mmp": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Three 60-minute private strategy sessions (1 per month on Zoom or Google Meet)</p><p>Access to me between calls via email or voice notes</p><p>Session summaries after each call with notes, actions and resources</p><p>Support on topics like: </p><p>Sourcing and curating inventory</p><p>Pricing and profitability</p><p>Building consistent systems</p><p>Brand Identity</p><p>Social media with purpose</p><p>Curating and launching collections</p><p>Travelling to source your own collections</p><p>...and whatever you need for this beautiful business</p><h2><strong>Investment</strong></h2><p><strong>$675 USD for 3 months</strong></p><p>This is a high-touch, supportive package. It’s not about doing more, it’s about doing what matters.<br/><br/>Let’s build something heirloom-worthy, together.</p>",
+            "text_font_class": "fs-body-100"
+          }
+        },
+        "button_yQbajE": {
+          "type": "button",
+          "settings": {
+            "link": "shopify://products/the-art-of-the-hunt-how-to-slay-any-french-brocante-or-vintage-market",
+            "link_text": "Coming Soon",
+            "button_style": "btn--primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_6jXbBK",
+        "text_YR9mmp",
+        "button_yQbajE"
+      ],
+      "settings": {
+        "image_position": "left",
+        "image": "shopify://shop_images/paris_girl_portrait.jpg",
+        "aspect_ratio": "square",
+        "focal_point": "image_presentation",
+        "image_caption": "",
+        "text_alignment": "left",
+        "show_small_image": false,
+        "image_small_focal_point": "center",
+        "background_color": "#f8f5f1",
+        "text_color": "#000000",
+        "button_background_color": "#af847b",
+        "button_text_color": "#f8f5f1",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-only"
+      }
+    },
+    "image_compare_wByP6P": {
+      "type": "image-compare",
+      "blocks": {
+        "image_rEzpei": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0710.jpg",
+            "focal_point": "image_presentation",
+            "filter_effect": "none",
+            "filter_amount": 100,
+            "color_overlay": "#000000",
+            "color_overlay_gradient": "",
+            "overlay_opacity": 40,
+            "show_label": true,
+            "text": "Before",
+            "text_position": "flex-start_flex-start",
+            "text_color": "#000000",
+            "text_container_color": "#ffffff"
+          }
+        },
+        "image_cAme4W": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0708.jpg",
+            "focal_point": "image_presentation",
+            "filter_effect": "none",
+            "filter_amount": 100,
+            "color_overlay": "#000000",
+            "color_overlay_gradient": "",
+            "overlay_opacity": 40,
+            "show_label": true,
+            "text": "After",
+            "text_position": "flex-end_flex-end",
+            "text_color": "#000000",
+            "text_container_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "image_rEzpei",
+        "image_cAme4W"
+      ],
+      "disabled": true,
+      "settings": {
+        "image_position": "below",
+        "aspect_ratio": "square",
+        "reveal_direction": "horizontal",
+        "image_max_width": 1400,
+        "slider_color": "#af847b",
+        "slider_arrows_color": "#ffffff",
+        "text_alignment": "center",
+        "heading": "transform your SPACE",
+        "heading_tag": "h2",
+        "heading_font_class": "fs-heading-3-base",
+        "subheading": "<p><em>Before</em> and <em>after</em> Atelier Chatelaine Design Services</p>",
+        "link": "",
+        "link_text": "",
+        "button_style": "btn--secondary",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "multi-column-1": {
+      "type": "multi-column",
+      "blocks": {
+        "block-0": {
+          "type": "image_column",
+          "settings": {
+            "image": "shopify://shop_images/the_danforth_home.png",
+            "image_width": 100,
+            "aspect_ratio": "square",
+            "enable_image_crop_circle": false,
+            "focal_point": "image_presentation",
+            "image_position": "above_text",
+            "image_link": "",
+            "small_caption": "",
+            "accent": "@THEDANFORTHHOME",
+            "heading": "",
+            "heading_tag": "h3",
+            "heading_font_class": "fs-heading-4-base",
+            "text": "",
+            "text_font_class": "fs-body-75",
+            "text_max_width": 100,
+            "link": "",
+            "link_text": "",
+            "button_style": "btn--primary"
+          }
+        },
+        "block-1": {
+          "type": "image_column",
+          "settings": {
+            "image": "shopify://shop_images/Hart_interior.png",
+            "image_width": 100,
+            "aspect_ratio": "square",
+            "enable_image_crop_circle": false,
+            "focal_point": "image_presentation",
+            "image_position": "above_text",
+            "image_link": "",
+            "small_caption": "",
+            "accent": "@HARTINTERIOR",
+            "heading": "",
+            "heading_tag": "h3",
+            "heading_font_class": "fs-heading-4-base",
+            "text": "",
+            "text_font_class": "fs-body-75",
+            "text_max_width": 100,
+            "link": "",
+            "link_text": "",
+            "button_style": "btn--primary"
+          }
+        },
+        "block-2": {
+          "type": "image_column",
+          "settings": {
+            "image": "shopify://shop_images/white_orchard_interiors.png",
+            "image_width": 100,
+            "aspect_ratio": "square",
+            "enable_image_crop_circle": false,
+            "focal_point": "image_presentation",
+            "image_position": "above_text",
+            "image_link": "",
+            "small_caption": "",
+            "accent": "@WHITEORCHARDINTERIORS",
+            "heading": "",
+            "heading_tag": "h3",
+            "heading_font_class": "fs-heading-4-base",
+            "text": "",
+            "text_font_class": "fs-body-75",
+            "text_max_width": 100,
+            "link": "",
+            "link_text": "",
+            "button_style": "btn--primary"
+          }
+        },
+        "block-3": {
+          "type": "image_column",
+          "settings": {
+            "image": "shopify://shop_images/life_styled_by_lana.png",
+            "image_width": 100,
+            "aspect_ratio": "square",
+            "enable_image_crop_circle": false,
+            "focal_point": "image_presentation",
+            "image_position": "above_text",
+            "image_link": "",
+            "small_caption": "",
+            "accent": "@lifestyledbylana",
+            "heading": "",
+            "heading_tag": "h3",
+            "heading_font_class": "fs-heading-4-base",
+            "text": "",
+            "text_font_class": "fs-body-100",
+            "text_max_width": 100,
+            "link": "",
+            "link_text": "",
+            "button_style": "btn--primary"
+          }
+        },
+        "block-4": {
+          "type": "image_column",
+          "settings": {
+            "image": "shopify://shop_images/Natalie_a-Paquin.png",
+            "image_width": 100,
+            "aspect_ratio": "square",
+            "enable_image_crop_circle": false,
+            "focal_point": "image_presentation",
+            "image_position": "above_text",
+            "image_link": "",
+            "small_caption": "",
+            "accent": "@natalieapaquin",
+            "heading": "",
+            "heading_tag": "h3",
+            "heading_font_class": "fs-heading-4-base",
+            "text": "",
+            "text_font_class": "fs-body-100",
+            "text_max_width": 100,
+            "link": "",
+            "link_text": "",
+            "button_style": "btn--primary"
+          }
+        }
+      },
+      "block_order": [
+        "block-0",
+        "block-1",
+        "block-2",
+        "block-3",
+        "block-4"
+      ],
+      "settings": {
+        "title": "as FEATURED BY",
+        "heading_tag": "h2",
+        "heading_font_class": "fs-heading-3-base",
+        "subheading": "",
+        "heading_alignment": "left",
+        "content_vertical_alignment": "center",
+        "content_background_padding": "small",
+        "columns": "5",
+        "column_spacing": 12,
+        "row_spacing": 12,
+        "column_alignment": "center",
+        "enable_slider_mobile": false,
+        "columns_mobile": "1",
+        "column_spacing_mobile": 4,
+        "row_spacing_mobile": 4,
+        "column_alignment_mobile": "center",
+        "background_behind_columns": false,
+        "background_color": "#f8f5f1",
+        "text_color": "#000000",
+        "button_background_color": "#000000",
+        "button_text_color": "#ffffff",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "newsletter_compact_YaRUqg": {
+      "type": "newsletter-compact",
+      "blocks": {
+        "text_content_hj8cjW": {
+          "type": "text_content",
+          "settings": {
+            "width": "600",
+            "title": "subscribe to SUSTAINABILITY",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-4-base",
+            "subheading": "",
+            "subheading_tag": "h3",
+            "subheading_font_class": "fs-heading-5-base",
+            "text": "<p>Be the first to know about upcoming  vintage drops, promotions, and inspiring blog posts from <em>Atelier Chatelaine.</em></p>",
+            "text_font_class": "fs-body-75"
+          }
+        },
+        "newsletter_signup_pJNcrR": {
+          "type": "newsletter_signup",
+          "settings": {
+            "signup_link_text": "Sign up",
+            "footer_text": "<p>By completing this form, you are signing up to receive our emails and can unsubscribe at any time.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_content_hj8cjW",
+        "newsletter_signup_pJNcrR"
+      ],
+      "settings": {
+        "spacing_mode": "between",
+        "alignment": "center",
+        "focal_point": "image_presentation",
+        "focal_point_mobile": "image_presentation",
+        "background_color": "#636363",
+        "text_color": "#f8f5f1",
+        "input_color": "#000000",
+        "input_background": "#ffffff",
+        "button_background_color": "#af847b",
+        "button_text_color": "#ffffff",
+        "color_overlay": "#000000",
+        "color_overlay_gradient": "",
+        "overlay_opacity": 0,
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "recently_viewed_products_dGbLGx": {
+      "type": "recently-viewed-products",
+      "settings": {
+        "title": "still LOOKING?",
+        "heading_tag": "h2",
+        "subheading": "<p>Vintage items go fast. Add these to your cart before they're gone!</p>",
+        "maximum_products": 8,
+        "columns": "4",
+        "mobile_columns": "2",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-only"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_hero_zRFTyX",
+    "rich-text-1",
+    "image-with-text-1",
+    "image_with_text_dQ8Ap7",
+    "image_compare_wByP6P",
+    "multi-column-1",
+    "newsletter_compact_YaRUqg",
+    "recently_viewed_products_dGbLGx"
+  ]
+}

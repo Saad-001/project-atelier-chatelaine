@@ -1,0 +1,249 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product--default",
+      "blocks": {
+        "product_header": {
+          "type": "product_header",
+          "settings": {
+            "show_divider": true,
+            "show_vendor": false,
+            "show_sku": true,
+            "show_discount": true,
+            "discount_format": "percent_off",
+            "show_product_rating": false,
+            "show_sale_badge": true,
+            "show_custom_badges": true
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {
+            "show_labels": true
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "enable_sticky_atc_bar_desktop": true,
+            "enable_sticky_atc_bar_mobile": true,
+            "divider_width": "border--thin"
+          }
+        },
+        "spacer": {
+          "type": "spacer",
+          "settings": {
+            "space": 4,
+            "column_placement": "left"
+          }
+        },
+        "featured_products": {
+          "type": "featured_products",
+          "disabled": true,
+          "settings": {
+            "heading": "Style Together With",
+            "heading_tag": "h3",
+            "column_placement": "right",
+            "max_products": 3,
+            "product_source": "app-recommendations",
+            "product_list": [],
+            "enable_swiper_mobile": true,
+            "display_as_collapsible_row": false,
+            "expand_by_default": true,
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "product_header",
+        "quantity_selector",
+        "buy_buttons",
+        "spacer",
+        "featured_products"
+      ],
+      "settings": {
+        "enable_sticky_product_details": true,
+        "show_breadcrumbs": false,
+        "show_navigation_buttons": false,
+        "auto_collapse_rows": false,
+        "show_featured_media_first": false,
+        "gallery_style": "grid",
+        "gallery_style_mobile": "carousel",
+        "gallery_size": "small",
+        "gallery_overflow": "2",
+        "enable_video_looping": true,
+        "enable_product_lightbox": true,
+        "image_aspect_ratio": "portrait",
+        "enable_multiple_variant_media": false,
+        "enable_mobile_carousel_looping": false,
+        "show_mobile_carousel_images_full_width": false,
+        "hide_mobile_carousel_dots": false,
+        "enable_gift_card_recipient": true,
+        "enable_animation": true
+      }
+    },
+    "rich_text_pFTJhg": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_Fy4WVQ": {
+          "type": "heading",
+          "settings": {
+            "title": "90-Minute Clarity Session",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-2-base"
+          }
+        },
+        "text_PfG7Lm": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A focused 90-minute session for clarity and confident decisions.</p><p>This is a high-impact deep dive designed to untangle a specific question or sticking point in your vintage business or sourcing practice. We focus on what matters most right now, so you leave with direction, structure, and a clear next step.</p><p><strong>This session is ideal if you are working through:</strong></p><ul><li>sourcing strategy and what to buy</li></ul><ul><li>pricing and curation decisions</li></ul><ul><li>planning a buying trip with confidence</li></ul><ul><li>shipping and logistics, without the headache</li></ul><ul><li>positioning and brand clarity for a vintage business</li></ul><ul><li>simplifying your systems so the work feels lighter</li></ul><p><strong>What you receive</strong></p><ul><li>90-minute private session with Kathy</li></ul><ul><li>A clear plan for next steps, based on your goals</li></ul><ul><li>A focused approach that cuts through overwhelm and noise</li></ul><p><strong>Who this is for</strong></p><p>Collectors, vintage sellers, interior designers, and creative entrepreneurs who want practical guidance grounded in real market experience.</p><p><strong>After purchase</strong></p><p>You will receive an email with a short intake form and a link to schedule your session.</p><p>The intake form allows me to review your business, goals, or sourcing plans in advance, so we can use our time well and focus on what will be most useful to you.</p>",
+            "text_font_class": "fs-body-100"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Fy4WVQ",
+        "text_PfG7Lm"
+      ],
+      "name": "t:sections.rich_text.presets.name",
+      "settings": {
+        "alignment": "left_left",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "rich_text_QggAdT": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_mmLhBb": {
+          "type": "heading",
+          "settings": {
+            "title": "Success Stories",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-2-base"
+          }
+        },
+        "text_WVpe4C": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em>I came with scattered questions and left with a clear plan. Kathy cut through the noise and helped me focus on what truly mattered.</em></p><p><strong>Lisa, Business Owner</strong></p>",
+            "text_font_class": "fs-body-100"
+          }
+        }
+      },
+      "block_order": [
+        "heading_mmLhBb",
+        "text_WVpe4C"
+      ],
+      "name": "t:sections.rich_text.presets.name",
+      "settings": {
+        "alignment": "center_center",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "collapsible_row_list_HreNVD": {
+      "type": "collapsible-row-list",
+      "blocks": {
+        "item_XkayjL": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "Who is this session for",
+            "text": "<p>Collectors, vintage sellers, and creative entrepreneurs who want informed guidance and clarity.</p>"
+          }
+        },
+        "item_fkFcFa": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "What should I prepare before the session",
+            "text": "<p>You do not need to prepare anything formal. The intake form will help clarify your priorities, and you are welcome to bring specific questions, listings, or plans you would like to discuss.</p>"
+          }
+        },
+        "item_czaq6B": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "How do we meet",
+            "text": "<p>Sessions take place over video. You will receive scheduling details after purchase.</p>"
+          }
+        },
+        "item_gxJbDM": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "What kind of outcome can I expect",
+            "text": "<p>You can expect clear direction and practical next steps tailored to your situation so you can move forward with confidence.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_XkayjL",
+        "item_fkFcFa",
+        "item_czaq6B",
+        "item_gxJbDM"
+      ],
+      "name": "t:sections.collapsible_row_list.presets.name",
+      "settings": {
+        "title": "Frequently asked questions",
+        "heading_tag": "h2",
+        "heading_font_class": "fs-heading-3-base",
+        "heading_alignment": "center",
+        "subheading": "",
+        "subheading_tag": "h3",
+        "subheading_font_class": "fs-heading-5-base",
+        "item_heading_font": "heading",
+        "auto_collapse_rows": false,
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "recommendations": {
+      "type": "recommended-products",
+      "disabled": true,
+      "settings": {
+        "title": "Recommended products",
+        "heading_tag": "h2",
+        "subheading": "",
+        "maximum_products": 8,
+        "columns": "4",
+        "mobile_columns": "2",
+        "enable_animation": true,
+        "divider_style": "solid",
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_pFTJhg",
+    "rich_text_QggAdT",
+    "collapsible_row_list_HreNVD",
+    "recommendations"
+  ]
+}

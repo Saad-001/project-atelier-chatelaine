@@ -1,0 +1,142 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_hero_htkpUN": {
+      "type": "image-hero",
+      "blocks": {
+        "heading_GYrki7": {
+          "type": "heading",
+          "settings": {
+            "title": "The Collection",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-display-3"
+          }
+        }
+      },
+      "block_order": [
+        "heading_GYrki7"
+      ],
+      "settings": {
+        "image_aspect": "custom",
+        "desktop_height": 75,
+        "mobile_height": 50,
+        "image": "shopify://shop_images/anitue_books_neutrals_with_red_10a63e06-7dcd-4089-a88d-028a032e7ba0.jpg",
+        "image_mobile": "shopify://shop_images/French_gilt_frames_and_art.jpg",
+        "focal_point": "image_presentation",
+        "mobile_focal_point": "image_presentation",
+        "media_link": "",
+        "text_position": "center_center",
+        "text_position_mobile": "center_center",
+        "text_color": "#ffffff",
+        "button_background_color": "#ffffff",
+        "button_text_color": "#363732",
+        "color_overlay": "#000000",
+        "color_overlay_gradient": "",
+        "overlay_opacity": 26,
+        "enable_animation": true,
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_breadcrumbs": true,
+        "show_collection_description": false,
+        "show_collection_image": true,
+        "image_aspect": "custom",
+        "desktop_height": 50,
+        "mobile_height": 50,
+        "focal_point": "image_presentation",
+        "text_position": "flex-start_flex-start",
+        "text_position_mobile": "flex-start_flex-start",
+        "text_color": "#dccbc6",
+        "color_overlay": "#f5f4f2",
+        "color_overlay_gradient": "",
+        "overlay_opacity": 0,
+        "enable_animation": true,
+        "section_padding": "section--vertical-padding-top-bottom"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "columns_desktop": "3",
+        "columns_mobile": "1",
+        "rows": "4",
+        "show_item_count": true,
+        "show_sort": true,
+        "show_filters": true,
+        "enable_sticky_filter_bar": true,
+        "desktop_filter_location": "filter_bar",
+        "collapse_filter_bar": false,
+        "enable_sticky_filter_sidebar": true,
+        "collapse_filter_groups_desktop": true,
+        "collapse_filter_groups_mobile": true,
+        "show_swatch_filters": true,
+        "show_chip_filters": true,
+        "chip_layout": "3col",
+        "pagination": "paginated",
+        "enable_animation": true,
+        "divider_style": "none"
+      }
+    },
+    "custom_liquid_qVHjmi": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom_liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<style>\n  .divider-separator {\n    width: 70%;\n    height: 1px;\n    background-color: #363732;\n    margin: 0 auto;\n  }\n</style>\n<div class=\"divider-separator\"></div>",
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-none"
+      }
+    },
+    "rich_text_wPKFj6": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_RTmA8w": {
+          "type": "heading",
+          "settings": {
+            "title": "The Art of Placement",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-3-base"
+          }
+        },
+        "text_bBWbkp": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Every piece in the Atelier is selected for its ability to tell a story. We believe in mixing eras, textures, and histories.</p>",
+            "text_font_class": "fs-body-75"
+          }
+        }
+      },
+      "block_order": [
+        "heading_RTmA8w",
+        "text_bBWbkp"
+      ],
+      "name": "t:sections.rich_text.presets.name",
+      "settings": {
+        "alignment": "center_center",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    }
+  },
+  "order": [
+    "image_hero_htkpUN",
+    "banner",
+    "product-grid",
+    "custom_liquid_qVHjmi",
+    "rich_text_wPKFj6"
+  ]
+}

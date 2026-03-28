@@ -1,0 +1,216 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product--default",
+      "blocks": {
+        "product_header": {
+          "type": "product_header",
+          "settings": {
+            "show_divider": true,
+            "show_vendor": true,
+            "show_sku": true,
+            "show_discount": true,
+            "discount_format": "percent_off",
+            "show_product_rating": false,
+            "show_sale_badge": true,
+            "show_custom_badges": true
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "variant_popup_option": "",
+            "variant_popup_icon": "measuring-tape",
+            "variant_popup_text": "",
+            "variant_popup_page": "",
+            "swatch_size": "medium",
+            "chip_layout": "3col"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "enable_sticky_atc_bar_desktop": false,
+            "enable_sticky_atc_bar_mobile": false,
+            "divider_width": "none"
+          }
+        },
+        "product_callouts": {
+          "type": "product_callouts",
+          "settings": {
+            "title": "What's Included",
+            "title_tag": "h3",
+            "add_box": true,
+            "add_dividers": true,
+            "icon_1": "globe",
+            "text_1": "<p><strong>A personalized, three day sourcing itinerary</strong></p>",
+            "icon_2": "price-tag",
+            "text_2": "<p><strong>Curated brocantes, markets, and antique shops</strong></p>",
+            "icon_3": "checked-box",
+            "text_3": "<p><strong>Practical guidance and planning notes</strong></p>",
+            "icon_4": "heart",
+            "text_4": "<p><strong>Local recommendations to support your experience</strong></p>",
+            "icon_5": "none",
+            "text_5": "",
+            "icon_6": "none",
+            "text_6": "",
+            "display_as_collapsible_row": false,
+            "expand_by_default": false,
+            "icon": "none"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "title": "Description",
+            "title_tag": "h3",
+            "text_font_class": "fs-body-100",
+            "column_placement": "right",
+            "display_as_collapsible_row": true,
+            "expand_by_default": true,
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "product_header",
+        "variant_picker",
+        "buy_buttons",
+        "product_callouts",
+        "description"
+      ],
+      "settings": {
+        "enable_sticky_product_details": false,
+        "show_breadcrumbs": false,
+        "show_navigation_buttons": false,
+        "auto_collapse_rows": false,
+        "show_featured_media_first": false,
+        "gallery_style": "thumbnails",
+        "gallery_style_mobile": "carousel",
+        "gallery_size": "medium",
+        "gallery_overflow": "3",
+        "enable_video_looping": true,
+        "enable_product_lightbox": true,
+        "image_aspect_ratio": "natural",
+        "enable_multiple_variant_media": false,
+        "enable_mobile_carousel_looping": false,
+        "show_mobile_carousel_images_full_width": false,
+        "hide_mobile_carousel_dots": false,
+        "enable_gift_card_recipient": true,
+        "enable_animation": true
+      }
+    },
+    "rich_text_xNL4Cm": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_WGjWkk": {
+          "type": "heading",
+          "settings": {
+            "title": "Success Stories",
+            "heading_tag": "h2",
+            "heading_font_class": "fs-heading-2-base"
+          }
+        },
+        "text_e8ixCP": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I'm so glad I came across Atelier Chatelaine on Instagram! I planned a trip to England to source antiques and realized there were too many options for areas to buy and events to attend. Instead of being overwhelmed trying to make the right decisions, I discussed my goals with Kathy and talked through options to suit my needs. She took the time to explain the nuances of international sourcing, provided great options and planned an amazing few days of sourcing! Amazing. I'll never worry about planning the right sourcing trip again.</p><p><strong>Deb, Business Owner</strong></p>",
+            "text_font_class": "fs-body-100"
+          }
+        }
+      },
+      "block_order": [
+        "heading_WGjWkk",
+        "text_e8ixCP"
+      ],
+      "name": "t:sections.rich_text.presets.name",
+      "settings": {
+        "alignment": "center_center",
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    },
+    "collapsible_row_list_iyBdJq": {
+      "type": "collapsible-row-list",
+      "blocks": {
+        "item_wP8KmR": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "How quickly will I receive it?",
+            "text": "<p>Your custom 3-day itinerary will be delivered by email within a week of confirming your intake form. This allows time for thoughtful curation based on your specific interests and travel dates.</p>"
+          }
+        },
+        "item_fxiGfF": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "Is this tailored to my dates?",
+            "text": "<p>Yes, absolutely. The itinerary is customized based on the dates you provide in your intake form. We'll create a schedule that works with your specific travel window and preferences.</p>"
+          }
+        },
+        "item_F3qcU8": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "Is travel included?",
+            "text": "<p>This is a curated itinerary and planning guide. Travel arrangements, accommodations, and transportation are not included. The itinerary provides you with a clear route, sourcing locations, and thoughtful pacing to guide your own travel planning.</p>"
+          }
+        },
+        "item_NitkKw": {
+          "type": "item",
+          "settings": {
+            "expand_by_default": false,
+            "icon": "none",
+            "title": "Can I request an extension?",
+            "text": "<p>Yes. If you'd like additional days or a follow-up itinerary, we can discuss extension options. Contact us after purchase to explore customized add-ons for your sourcing journey.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_wP8KmR",
+        "item_fxiGfF",
+        "item_F3qcU8",
+        "item_NitkKw"
+      ],
+      "name": "t:sections.collapsible_row_list.presets.name",
+      "settings": {
+        "title": "Frequently asked questions",
+        "heading_tag": "h2",
+        "heading_font_class": "fs-heading-3-base",
+        "heading_alignment": "center",
+        "subheading": "",
+        "subheading_tag": "h3",
+        "subheading_font_class": "fs-heading-5-base",
+        "item_heading_font": "heading",
+        "auto_collapse_rows": false,
+        "enable_animation": true,
+        "divider_style": "none",
+        "section_padding": "section--vertical-padding-top-bottom",
+        "content_width": "custom",
+        "custom_content_width": 700
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_xNL4Cm",
+    "collapsible_row_list_iyBdJq"
+  ]
+}
